@@ -413,6 +413,7 @@ jobs:
           cat > feeds.tmp <<'EOF'
           src-git passwall_packages https://github.com/Openwrt-Passwall/openwrt-passwall-packages.git;main
           src-git passwall2 https://github.com/Openwrt-Passwall/openwrt-passwall2.git;main
+          src-git passwall https://github.com/Openwrt-Passwall/openwrt-passwall.git^b68d07151acf7ececda2e00194d337a77bdf3562
           EOF
           cat feeds.conf.default >> feeds.tmp
           mv feeds.tmp feeds.conf.default
